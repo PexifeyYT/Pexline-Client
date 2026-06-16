@@ -1,0 +1,16 @@
+[
+{
+  "modid": "pexlineclient",
+  "name": "PexLine Client",
+  "description": "A polished, light-purple Minecraft client mod with HUD modules, custom crosshair, performance optimizations, and more.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Pexifey"],
+  "credits": "by Pexifey",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
